@@ -1,7 +1,8 @@
 # Development Workflows
 
 ## Local build and test
-- Restore, build, and pack in one step: `dotnet build src/MX.CodDemoReader.slnx` (multi-targets net9.0 and net10.0 and produces the NuGet package on build).
+- Install the .NET 11 SDK specified in `global.json` and the .NET 10 runtime to test both supported targets.
+- Restore, build, and pack in one step: `dotnet build src/MX.CodDemoReader.slnx` (multi-targets net10.0 and net11.0 and produces the NuGet package on build).
 - Run decoder and generated demo-stream regression tests with `dotnet test src/MX.CodDemoReader.slnx`.
 
 ## Versioning and releases
