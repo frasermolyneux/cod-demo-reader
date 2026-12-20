@@ -2,7 +2,9 @@
 
 A .NET library for reading metadata from Call of Duty 2, 4, and 5 Huffman-encoded demo files. Extracts game configuration, map names, server details, and other metadata without full demo playback.
 
-The package targets .NET 10 and .NET 11.
+## Breaking change: .NET 9
+
+Version 2.x targets .NET 10 and .NET 11, not .NET 9. Version 1.0.65 also lacks a .NET 9 asset despite its 1.x version. Applications that cannot yet upgrade can pin the previously published 1.0.59 package using `Version="[1.0.59]"`; .NET 9 is out of Microsoft support and should be upgraded.
 
 ## Installation
 
