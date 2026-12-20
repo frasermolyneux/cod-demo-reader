@@ -1,6 +1,6 @@
 # Overview
 
-MX.CodDemoReader is a .NET library that extracts configuration metadata from Call of Duty 2/4/5 demo files that are Huffman-compressed. It targets net9.0 and net10.0, shipping as the NuGet package `MX.CodDemoReader`.
+MX.CodDemoReader is a .NET library that extracts configuration metadata from Call of Duty 2/4/5 demo files that are Huffman-compressed. It targets net10.0 and net11.0, shipping as the NuGet package `MX.CodDemoReader`.
 
 ## Core concepts
 - `DemoReader` decodes a demo stream using Huffman frequency tables (Quake3 table for Call of Duty 2; Call of Duty 4 table reused for Call of Duty 4/5) and pulls out the game-state config block.

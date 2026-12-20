@@ -12,7 +12,7 @@
 * [Development Workflows](/docs/development-workflows.md) - Local build commands, versioning, and CI/CD outline
 
 ## Overview
-MX.CodDemoReader is a C# library for extracting configuration metadata from Call of Duty 2/4/5 demo files that use Huffman compression. It builds Huffman trees from game-specific frequency tables, decodes the game-state block, and surfaces cvar values like map, mod, gametype, and server. The package targets net9.0 and net10.0 and publishes to NuGet as `MX.CodDemoReader` under GPL-3.0-only.
+MX.CodDemoReader is a C# library for extracting configuration metadata from Call of Duty 2/4/5 demo files that use Huffman compression. It builds Huffman trees from game-specific frequency tables, decodes the game-state block, and surfaces cvar values like map, mod, gametype, and server. The package targets net10.0 and net11.0 and publishes to NuGet as `MX.CodDemoReader` under GPL-3.0-only.
 
 ## NuGet Packages
 

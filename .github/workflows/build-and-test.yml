@@ -18,6 +18,6 @@ jobs:
       - uses: frasermolyneux/actions/dotnet-ci@a6271c58ed8e8f3b6fbdb738ac7566863fdc38c8 # dotnet-ci/v2.1.2
         with:
           dotnet-version: |
-            9.0.x
             10.0.x
+            11.0.x
           src-folder: "src"

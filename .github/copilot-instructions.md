@@ -4,7 +4,7 @@ This repository publishes `MX.CodDemoReader`, a library for decoding Call of Dut
 
 ## Runtime and layout
 
-- SDK: `10.0.301` from `global.json`; the package targets `net9.0` and `net10.0`.
+- SDK: `11.0.101` from `global.json`; the package targets `net10.0` and `net11.0`.
 - Solution: `src/MX.CodDemoReader.slnx`.
 - Implementation and package project: `src/MX.CodDemoReader`.
 - Regression tests: `src/MX.CodDemoReader.Tests`.
