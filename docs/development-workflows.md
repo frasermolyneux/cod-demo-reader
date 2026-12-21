@@ -21,3 +21,5 @@
 - `copilot-setup-steps.yml` guards changes to workflow files.
 - `dependabot-automerge.yml` auto-merges approved Dependabot updates.
 - `release-version-and-tag.yml` and `release-publish-nuget.yml` handle version tagging and NuGet publishing.
+
+Pull request workflows (`pr-verify.yml`, `codequality.yml`, `dependabot-automerge.yml`) run on `opened`, `synchronize`, `reopened` and `ready_for_review`, and skip draft pull requests. They do not run on `labeled` or `unlabeled`, so label and other metadata changes neither start nor cancel builds. Add those event types only for a workflow that makes a genuine label decision.
