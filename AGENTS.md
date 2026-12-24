@@ -2,6 +2,8 @@
 
 .NET library for reading Call of Duty 2, 4, and 5 Huffman-compressed demo files and extracting server configuration metadata. It publishes the `MX.CodDemoReader` NuGet package.
 
+Follow the shared [delivery workflow](https://github.com/frasermolyneux/.github/blob/main/docs/delivery-workflow.md). Repository-specific exceptions are listed below.
+
 ## Locations
 
 - Solution: `src/MX.CodDemoReader.slnx`
